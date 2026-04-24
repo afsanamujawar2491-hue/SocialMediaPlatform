@@ -1,0 +1,32 @@
+.market-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+.market-page {
+  flex: 1;
+  padding: 20px;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.market-card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.market-img {
+  height: 120px;
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.dark .market-card {
+  background: #242526;
+  color: white;
+}

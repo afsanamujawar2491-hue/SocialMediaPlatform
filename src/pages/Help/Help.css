@@ -1,0 +1,21 @@
+.help-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+.help-page {
+  flex: 1;
+  padding: 20px;
+}
+
+.help-item {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.dark .help-item {
+  background: #242526;
+  color: white;
+}

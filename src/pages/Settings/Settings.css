@@ -1,0 +1,28 @@
+.settings-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+.settings-page {
+  flex: 1;
+  padding: 20px;
+}
+
+.setting-item {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.setting-item:hover {
+  background: #f0f2f5;
+}
+
+.dark .setting-item {
+  background: #242526;
+  color: white;
+}

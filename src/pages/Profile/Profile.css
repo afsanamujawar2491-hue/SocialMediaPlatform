@@ -1,0 +1,100 @@
+.profile {
+  margin-top: 60px;
+  background: #f0f2f5;
+}
+
+/* Cover Section */
+.profile-top {
+  position: relative;
+  width: 100%;
+}
+
+.cover-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Profile Picture */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid white;
+
+  position: absolute;
+  bottom: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Info */
+.profile-info {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.profile-info h2 {
+  margin: 0;
+}
+
+.profile-info p {
+  color: gray;
+}
+
+.profile-buttons {
+  margin-top: 10px;
+}
+
+.profile-buttons button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.profile-buttons button:first-child {
+  background: #1877f2;
+  color: white;
+}
+
+.profile-buttons button:last-child {
+  background: #e4e6eb;
+}
+
+/* Tabs */
+.profile-tabs {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  background: white;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.profile-tabs span {
+  margin: 0 15px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.profile-tabs .active {
+  color: #1877f2;
+  border-bottom: 2px solid #1877f2;
+}
+
+/* Feed */
+.profile-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}.profile-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+.profile {
+  flex: 2;
+}

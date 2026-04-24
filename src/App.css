@@ -1,38 +1,40 @@
-.App {
-  text-align: center;
+/* Light (default) */
+body {
+  background: #f0f2f5;
+  color: black;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* DARK MODE */
+.dark {
+  background: #18191a;
+  color: #e4e6eb;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Navbar */
+.dark .navbar {
+  background: #242526;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Sidebar */
+.dark .sidebar {
+  background: #242526;
+}
+
+/* Cards */
+.dark .post,
+.dark .create-post,
+.dark .rightbar {
+  background: #242526;
+}
+
+/* Inputs */
+.dark input {
+  background: #3a3b3c;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Hover */
+.dark .sidebar-item:hover,
+.dark .nav-center-icon:hover {
+  background: #3a3b3c;
 }

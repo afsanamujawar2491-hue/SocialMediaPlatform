@@ -1,0 +1,81 @@
+/* MAIN RIGHTBAR */
+.rightbar {
+  width: 220px;
+  min-width: 220px;
+  background: white;
+  border-left: 1px solid #ddd;
+
+  position: fixed;
+  right: 0;
+  top: 60px;
+
+  height: calc(100vh - 60px);
+
+  padding: 15px;
+
+  transition: transform 0.3s ease;
+}
+
+/* OPEN */
+.rightbar.open {
+  transform: translateX(0);
+}
+
+/* CLOSED */
+.rightbar.closed {
+  transform: translateX(100%);
+}
+
+/* HEADER */
+.rightbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.rightbar-header span {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* FRIEND */
+.friend {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.online {
+  width: 10px;
+  height: 10px;
+  background: green;
+  border-radius: 50%;
+}
+
+/* COLLAPSED BUTTON */
+.chat-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  background: #1877f2;
+  color: white;
+
+  padding: 10px 15px;
+  border-radius: 20px;
+
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* DARK MODE */
+.dark .rightbar {
+  background: #242526;
+  color: white;
+}
+
+.dark .chat-toggle {
+  background: #3a3b3c;
+}

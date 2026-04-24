@@ -1,0 +1,82 @@
+/* Profile card */
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.sidebar-profile:hover {
+  background: #f0f2f5;
+}
+
+/* Profile image */
+.profile-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* Name */
+.profile-name {
+  font-weight: 500;
+}
+
+.sidebar {
+  height: calc(100vh - 60px);
+  background: white;
+  border-right: 1px solid #ddd;
+  position: sticky;
+  top: 60px;
+  padding: 10px;
+}
+
+/* Each item */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Icon */
+.icon svg {
+  font-size: 26px;
+  color: #1877f2;
+}
+
+/* Text */
+.text {
+  font-size: 15px;
+}
+
+/* Hover animation */
+.sidebar-item:hover {
+  background: #f0f2f5;
+  transform: translateX(5px);
+}
+
+/* Active item */
+.sidebar-item.active {
+  background: #e7f3ff;
+  font-weight: bold;
+}
+
+/* Active icon */
+.sidebar-item.active .icon svg {
+  color: #1877f2;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+}

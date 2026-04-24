@@ -1,0 +1,134 @@
+/* OVERLAY */
+.fb-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.5);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+}
+
+/* BOX */
+.fb-post-box {
+  width: 500px;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+/* HEADER */
+.fb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* USER */
+.fb-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.fb-user img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.privacy {
+  font-size: 12px;
+  background: #e4e6eb;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* TEXTAREA */
+.fb-post-box textarea {
+  width: 100%;
+  height: 100px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 16px;
+}
+
+/* PREVIEW */
+.fb-preview {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* OPTIONS */
+.fb-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* POST BUTTON */
+.fb-post-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+
+  border: none;
+  border-radius: 5px;
+  background: #1877f2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* EMOJI PICKER POSITION */
+.emoji-picker {
+  position: absolute;
+  bottom: 80px;
+  right: 20px;
+  z-index: 1000;
+}
+/* location*/
+.location-text {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.post-location {
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 5px;
+}
+/* DISABLED */
+.fb-post-btn.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* DARK MODE */
+.dark .fb-post-box {
+  background: #242526;
+  color: white;
+}
+
+.dark .privacy {
+  background: #3a3b3c;
+}

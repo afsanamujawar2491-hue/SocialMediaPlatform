@@ -1,0 +1,66 @@
+.account-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+/* PAGE */
+.account-page {
+  flex: 1;
+  padding: 20px;
+}
+
+/* CARD */
+.account-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.account-card h3 {
+  margin-bottom: 10px;
+}
+
+.account-card label {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.account-card input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  margin-top: 5px;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* DARK MODE */
+.dark .account-card {
+  background: #242526;
+  color: white;
+}
+
+.dark input {
+  background: #3a3b3c;
+  color: white;
+  border: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .account-layout {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,31 @@
+.privacy-layout {
+  display: flex;
+  margin-top: 60px;
+}
+
+.privacy-page {
+  flex: 1;
+  padding: 20px;
+}
+
+.privacy-item {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.privacy-item button {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dark .privacy-item {
+  background: #242526;
+  color: white;
+}
